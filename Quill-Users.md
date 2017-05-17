@@ -4,3 +4,4 @@ Add your event to the list if you're using Quill for your event!
 * [Blueprint 2016-17](https://blueprint.hackmit.org)
 * [MakeMIT 2016-17](https://makemit.org)
 * [ConUHacks II](https://conuhacks.io/)
+* [JankHack 2017](https://jankhack.party)
