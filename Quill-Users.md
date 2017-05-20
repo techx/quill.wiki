@@ -6,3 +6,4 @@ Add your event to the list if you're using Quill for your event!
 * [HackGT 3](https://fall2016.hack.gt)
 * [ConUHacks II](https://conuhacks.io/)
 * [JankHack 2017](https://jankhack.party)
+* [TigerHacks 2017](http://tiger-hacks.com)
