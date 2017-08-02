@@ -7,3 +7,4 @@ Add your event to the list if you're using Quill for your event!
 * [ConUHacks II](https://conuhacks.io/)
 * [JankHack 2017](https://jankhack.party)
 * [TigerHacks 2017](http://tiger-hacks.com)
+* [DubHacks 2017](http://dubhacks.co)
