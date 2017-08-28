@@ -11,3 +11,4 @@ Add your event to the list if you're using Quill for your event!
 * [HackSC 2017](http://hacksc.com)
 * [VandyHacks 2017](https://vandyhacks.org)
 * [HackMTY 2017](http://hackmty.com)
+* [Hack K-State 2016-17](https://hackkstate.tech)
