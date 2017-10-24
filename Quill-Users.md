@@ -14,3 +14,4 @@ Add your event to the list if you're using Quill for your event!
 * [Hack K-State 2016-17](https://hackkstate.tech)
 * [Hack the Hill 2017](https://hackthehill.org)
 * [WHACK 2017](http://wellesleyhacks.org/)
+* [Hack the Hammer](http://hackthehammer.com/)
