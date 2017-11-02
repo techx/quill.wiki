@@ -15,3 +15,4 @@ Add your event to the list if you're using Quill for your event!
 * [Hack the Hill 2017](https://hackthehill.org)
 * [WHACK 2017](http://wellesleyhacks.org/)
 * [Hack the Hammer](http://hackthehammer.com/)
+* [UHack 2017](http://uhackis.life/)
