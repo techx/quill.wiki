@@ -16,3 +16,4 @@ Add your event to the list if you're using Quill for your event!
 * [WHACK 2017](http://wellesleyhacks.org/)
 * [Hack the Hammer](http://hackthehammer.com/)
 * [UHack 2017](http://uhackis.life/)
+* [HackUCI 2018](https://hackuci.com/apply)
