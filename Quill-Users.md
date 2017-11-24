@@ -20,3 +20,4 @@ Add your event to the list if you're using Quill for your event!
 * [Hack In The North 2018](https://www.hackinthenorth.com/)
 * [HackOHI/O 2018](http://hack.osu.edu)
 * [Junction 2017](https://hackjunction.com/)
+* [McHacks V] (https://mchacks.ca/)
