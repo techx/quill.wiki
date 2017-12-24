@@ -22,3 +22,4 @@ Add your event to the list if you're using Quill for your event!
 * [Junction 2017](https://hackjunction.com/)
 * [McHacks V](https://mchacks.ca/)
 * [MAHacks](http://mahacks.com)
+* [Uncommon Hacks](https://uncommonhacks.com)
