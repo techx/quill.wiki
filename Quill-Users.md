@@ -25,3 +25,4 @@ Add your event to the list if you're using Quill for your event!
 * [Uncommon Hacks](https://uncommonhacks.com)
 * [VTHacks](https://vthacks.com)
 * [HackUMBC Spring 2018](https://hackumbc.org/)
+* [HAkron 2.0 & 3000](https://hakron.io)
