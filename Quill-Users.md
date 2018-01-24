@@ -18,7 +18,7 @@ Add your event to the list if you're using Quill for your event!
 * [UHack 2017](http://uhackis.life/)
 * [HackUCI 2018](https://hackuci.com/apply)
 * [Hack In The North 2018](https://www.hackinthenorth.com/)
-* [MakeOHI/O 2018](http://make.osu.edu) (work in progress)
+* [MakeOHI/O 2018](http://make.osu.edu) (work in progress: [GitHub](https://github.com/ElectronicsOSU/quill-MakeOHIO-2018))
 * [Junction 2017](https://hackjunction.com/)
 * [McHacks V](https://mchacks.ca/)
 * [MAHacks](http://mahacks.com)
