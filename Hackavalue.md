@@ -1,0 +1,1 @@
+“Hack a value” is a periodic hackathon event convened to tackle a problem or a challenge in one or more of its main value areas. 
