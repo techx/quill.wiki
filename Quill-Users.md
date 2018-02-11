@@ -27,3 +27,4 @@ Add your event to the list if you're using Quill for your event!
 * [HackUMBC Spring 2018](https://hackumbc.org/)
 * [HAkron 2.0 & 3000](https://hakron.io)
 * [Hackavalue 2018](http://hackavalue.com)
+* [Bitcamp 2018](https://bit.camp/)
