@@ -28,3 +28,4 @@ Add your event to the list if you're using Quill for your event!
 * [HAkron 2.0 & 3000](https://hakron.io)
 * [Hackavalue 2018](http://hackavalue.com)
 * [Bitcamp 2018](https://bit.camp/)
+* [HackUCI 2018](https://www.hackuci.com)
