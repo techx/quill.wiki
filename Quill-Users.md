@@ -20,6 +20,7 @@ Add your event to the list if you're using Quill for your event!
 * [Hack In The North 2018](https://www.hackinthenorth.com/)
 * [MakeOHI/O 2018](http://make.osu.edu) (work in progress: [GitHub](https://github.com/ElectronicsOSU/quill-MakeOHIO-2018))
 * [Junction 2017](https://hackjunction.com/)
+* [Hackaburg 2018] (https://hackaburg.de/)
 * [McHacks V](https://mchacks.ca/)
 * [MAHacks](http://mahacks.com)
 * [Uncommon Hacks](https://uncommonhacks.com)
