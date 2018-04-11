@@ -31,3 +31,4 @@ Add your event to the list if you're using Quill for your event!
 * [Bitcamp 2018](https://bit.camp/)
 * [MasseyHacks IV](https://masseyhacks.ca/)
 * [LNMHacks 3](http://lnmhacks.com)
+* [HackLyon Alpha](https://alpha.hacklyon.com)
