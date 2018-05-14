@@ -32,3 +32,4 @@ Add your event to the list if you're using Quill for your event!
 * [MasseyHacks IV](https://masseyhacks.ca/)
 * [LNMHacks 3](http://lnmhacks.com)
 * [HackLyon Alpha](https://alpha.hacklyon.com)
+* [DeHUB Kenya Hack](http://csokimathi.club/)
