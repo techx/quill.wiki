@@ -34,3 +34,4 @@ Add your event to the list if you're using Quill for your event!
 * [HackLyon Alpha](https://alpha.hacklyon.com)
 * [DeHUB Kenya Hack](http://csokimathi.club/)
 * [HackTM 2018](http://hacktm.ro/)
+* [Hack.Moscow 2018](http://hack.moscow/)
