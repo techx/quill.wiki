@@ -38,3 +38,4 @@ Add your event to the list if you're using Quill for your event!
 * [Hackference India](http://hackference.in)
 * [hackCBS](https://hackcbs.github.io)
 * [HackOHI/O 2018](http://hack.osu.edu/)
+* [Howdy Hack 2018](https://howdyhack.aggiecodingclub.com)
