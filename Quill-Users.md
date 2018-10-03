@@ -43,3 +43,4 @@ Add your event to the list if you're using Quill for your event!
 * [TechTogether Boston 2019](https://www.techtogether.io/)
 * [HackIIITV 2018](http://hack.iiitv.ac.in)
 * [OxfordHACK 2018](http://www.oxfordhack.uk/)
+* [McDonogh Hacks I](https://mcdonoghhacks.org/)
