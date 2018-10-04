@@ -44,3 +44,4 @@ Add your event to the list if you're using Quill for your event!
 * [HackIIITV 2018](http://hack.iiitv.ac.in)
 * [OxfordHACK 2018](http://www.oxfordhack.uk/)
 * [McDonogh Hacks I](https://mcdonoghhacks.org/)
+* [WarHacks 2019](http://warhacks.ca/)
