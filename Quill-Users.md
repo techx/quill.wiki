@@ -39,6 +39,7 @@ Add your event to the list if you're using Quill for your event!
 * [hackCBS](http://register.hackcbs.tech)
 * [HackOHI/O 2018](http://hack.osu.edu/)
 * [Howdy Hack 2018](https://howdyhack.aggiecodingclub.com)
+* [Junction 2018](https://hackjunction.com/)
 * [VandyHacks](https://vandyhacks.org/)
 * [TechTogether Boston 2019](https://www.techtogether.io/)
 * [HackIIITV 2018](http://hack.iiitv.ac.in)
