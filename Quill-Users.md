@@ -47,3 +47,4 @@ Add your event to the list if you're using Quill for your event!
 * [McDonogh Hacks I](https://mcdonoghhacks.org/)
 * [WarHacks 2019](http://warhacks.ca/)
 * [ESIHack 2019](http://hack.esi.dz/)
+* [RealityVirtually 2019](https://realityvirtuallyhack.com/)
