@@ -50,3 +50,4 @@ Add your event to the list if you're using Quill for your event!
 * [RealityVirtually 2019](https://realityvirtuallyhack.com/)
 * [AthenaHacks 2019](https://www.athenahacks.com/)
 * [HackBordeaux 2019](https://www.hackbordeaux.com/)
+* [HackSC 2019](https://www.hacksc.com/)
