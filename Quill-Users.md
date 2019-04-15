@@ -14,7 +14,6 @@ Add your event to the list if you're using Quill for your event!
 * [Hack K-State 2016-17](https://hackkstate.tech)
 * [Hack the Hill 2017](https://hackthehill.org)
 * [WHACK 2017](http://wellesleyhacks.org/)
-* [Hack the Hammer](http://hackthehammer.com/)
 * [UHack 2017](http://uhackis.life/)
 * [HackUCI 2018](https://hackuci.com/apply)
 * [Hack In The North 2018](https://www.hackinthenorth.com/)
@@ -52,4 +51,4 @@ Add your event to the list if you're using Quill for your event!
 * [HackBordeaux 2019](https://www.hackbordeaux.com/)
 * [HackSC 2019](https://www.hacksc.com/)
 * [Hack.init()](https://hackinit.org/)
-* [urbanhacks] (https://hackthehammer.com/)
+* [Hack the Hammer](http://hackthehammer.com/)
