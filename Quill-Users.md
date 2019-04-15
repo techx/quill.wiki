@@ -52,3 +52,4 @@ Add your event to the list if you're using Quill for your event!
 * [HackBordeaux 2019](https://www.hackbordeaux.com/)
 * [HackSC 2019](https://www.hacksc.com/)
 * [Hack.init()](https://hackinit.org/)
+* [urbanhacks] (https://hackthehammer.com/)
