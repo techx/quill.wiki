@@ -52,3 +52,4 @@ Add your event to the list if you're using Quill for your event!
 * [HackSC 2019](https://www.hacksc.com/)
 * [Hack.init()](https://hackinit.org/)
 * [Hack the Hammer](http://hackthehammer.com/)
+* [HackRice 9](https://hack.rice.edu)
