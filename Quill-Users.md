@@ -36,7 +36,7 @@ Add your event to the list if you're using Quill for your event!
 * [Hack.Moscow 2018](http://hack.moscow/)
 * [Hackference India](http://hackference.in)
 * [hackCBS](http://register.hackcbs.tech)
-* [HackOHI/O 2018](http://hack.osu.edu/)
+* [HackOHI/O 2018-19](http://hack.osu.edu/)
 * [Howdy Hack 2018](https://howdyhack.aggiecodingclub.com)
 * [Junction 2018](https://hackjunction.com/)
 * [VandyHacks](https://vandyhacks.org/)
