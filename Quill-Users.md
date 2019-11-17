@@ -40,7 +40,6 @@ Add your event to the list if you're using Quill for your event!
 * [Howdy Hack 2018](https://howdyhack.aggiecodingclub.com)
 * [Junction 2018](https://hackjunction.com/)
 * [VandyHacks](https://vandyhacks.org/)
-* [TechTogether Boston 2019](https://www.techtogether.io/)
 * [HackIIITV 2018](http://hack.iiitv.ac.in)
 * [OxfordHACK 2018](http://www.oxfordhack.uk/)
 * [NaijaHacks 2018](naijahacks.com/)
@@ -55,3 +54,5 @@ Add your event to the list if you're using Quill for your event!
 * [Hack the Hammer](http://hackthehammer.com/)
 * [HackRice 9](https://hack.rice.edu)
 * [TartanHacks](https://tartanhacks.com/)
+* [BostonHacks IV] (https://bostonhacks.io)
+* [BostonHacks V] (https://bostonhacks.io)
