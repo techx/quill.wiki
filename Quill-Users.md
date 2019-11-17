@@ -54,5 +54,5 @@ Add your event to the list if you're using Quill for your event!
 * [Hack the Hammer](http://hackthehammer.com/)
 * [HackRice 9](https://hack.rice.edu)
 * [TartanHacks](https://tartanhacks.com/)
-* [BostonHacks IV] (https://bostonhacks.io)
-* [BostonHacks V] (https://bostonhacks.io)
+* [BostonHacks IV](https://bostonhacks.io)
+* [BostonHacks V](https://bostonhacks.io)
