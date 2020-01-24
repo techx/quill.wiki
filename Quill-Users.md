@@ -15,6 +15,7 @@ Add your event to the list if you're using Quill for your event!
 * [Hack the Hill 2017](https://hackthehill.org)
 * [WHACK 2017](http://wellesleyhacks.org/)
 * [UHack 2017](http://uhackis.life/)
+* [BothoHacks 2020](https://www.bothohacks.org/)
 * [HackUCI 2018](https://hackuci.com/apply)
 * [Hack In The North 2018](https://www.hackinthenorth.com/)
 * [MakeOHI/O 2018](http://make.osu.edu) (work in progress: [GitHub](https://github.com/ElectronicsOSU/quill-MakeOHIO-2018))
