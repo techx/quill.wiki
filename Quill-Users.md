@@ -48,7 +48,7 @@ Add your event to the list if you're using Quill for your event!
 * [WarHacks 2019](http://warhacks.ca/)
 * [ESIHack 2019](http://hack.esi.dz/)
 * [RealityVirtually 2019](https://realityvirtuallyhack.com/)
-* [AthenaHacks 2019](https://www.athenahacks.com/)
+* [AthenaHacks 2019 & 2020](https://www.athenahacks.com/)
 * [HackBordeaux 2019](https://www.hackbordeaux.com/)
 * [HackSC 2019](https://www.hacksc.com/)
 * [Hack.init()](https://hackinit.org/)
