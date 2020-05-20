@@ -59,3 +59,4 @@ Add your event to the list if you're using Quill for your event!
 * [BostonHacks IV](https://bostonhacks.io)
 * [BostonHacks V](https://bostonhacks.io)
 * [HackNYU 2020](https://hacknyu.org)
+* [HackVenture 2020](https://thehackventure.com)
