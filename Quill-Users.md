@@ -61,3 +61,4 @@ Add your event to the list if you're using Quill for your event!
 * [HackNYU 2020](https://hacknyu.org)
 * [HackVenture 2020](https://thehackventure.com)
 * [HackBeanpot 2020 & 2021](https://hackbeanpot.com/)
+* [HackUTD VII](https://2021.hackutd.co)
