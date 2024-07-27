@@ -64,3 +64,4 @@ Add your event to the list if you're using Quill for your event!
 * [HackUTD VII](https://2021.hackutd.co)
 * [SmartMove 2020](https://smartmove.niua.org)
 * [MTA Hack 2021](https://mtahack.com)
+* [Opportunity Hack 2024](https://ohack.dev)
